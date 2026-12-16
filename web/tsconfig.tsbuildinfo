@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/components/emergencybanner.tsx","./src/components/imageupload.tsx","./src/components/webcamfeed.tsx","./src/types/detection.ts","./src/utils/drawdetections.ts"],"version":"5.9.3"}

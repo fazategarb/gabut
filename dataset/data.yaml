@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 8
+names: ['Help Me', 'Level 1', 'Level 2', 'Level 3', 'Level 4', 'Level 5', 'Operating As Expected', 'Turn-Down Operation']
+
+roboflow:
+  workspace: mask-ppe1
+  project: hand-gesture-j3usj
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/mask-ppe1/hand-gesture-j3usj/dataset/2

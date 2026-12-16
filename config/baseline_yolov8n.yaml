@@ -1,0 +1,11 @@
+name: baseline_yolov8n_416
+model: yolov8n.pt
+data: /content/dataset/data.yaml
+
+seed: 42
+imgsz: 416
+epochs: 25
+batch: 32
+optimizer: AdamW
+lr0: 0.001
+patience: 5

@@ -1,0 +1,33 @@
+# Python & Virtual Environment
+venv/
+.venv/
+__pycache__/
+*.pyc
+.Python
+.agent
+
+# Environment & Secrets
+.env
+*.key
+
+# Node / Web Client
+web/node_modules/
+web/dist/
+.vite/
+
+# Dataset 
+dataset/train/
+dataset/valid/
+dataset/test/
+*.zip
+
+# Docs
+docs/laporan/
+docs/literatur/
+docs/presentasi/
+docs/grafik/
+
+# Log & Cache Sementara
+runs/
+.DS_Store
+Thumbs.db
