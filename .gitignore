@@ -21,11 +21,13 @@ dataset/valid/
 dataset/test/
 *.zip
 
+# Models
+models/*
+!models/.gitkeep
+
 # Docs
-docs/laporan/
-docs/literatur/
-docs/presentasi/
-docs/grafik/
+docs/*
+!docs/.gitkeep
 
 # Log & Cache Sementara
 runs/
